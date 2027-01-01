@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 210" width="880" height="210" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 160" width="880" height="160" role="img" aria-labelledby="t">
   <title id="t">Owen W., computer programming student</title>
   <defs><style>
       .s { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
@@ -10,14 +10,13 @@
       @media (prefers-reduced-motion: reduce) { .blink, .tw { animation: none } }
     </style>
     <linearGradient id="grey" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#DCE3E6"/><stop offset="1" stop-color="#F1F4F5"/></linearGradient></defs>
-  <clipPath id="c"><rect x="1" y="1" width="878" height="208" rx="12"/></clipPath>
-  <g clip-path="url(#c)"><rect width="880" height="210" fill="#FFFFFF"/>
-  <rect y="158" width="880" height="52" fill="url(#grey)"/><rect y="158" width="880" height="1" fill="#B9C6CB"/>
+  <clipPath id="c"><rect x="1" y="1" width="878" height="158" rx="10"/></clipPath>
+  <g clip-path="url(#c)"><rect width="880" height="160" fill="#FFFFFF"/>
   </g>
-  <rect x="2.5" y="2.5" width="875" height="205" rx="12" fill="none" stroke="#19D3EE" stroke-width="5"/>
-  <text class="s" x="40" y="86" font-size="58" font-weight="800" letter-spacing="-1.5" fill="#0B2530">Owen W.</text>
-  <text class="s" x="42" y="122" font-size="18" font-weight="600" fill="#00788C">Computer programming student</text>
-  <text class="m" x="42" y="189" font-size="14" fill="#0B2530"><tspan fill="#00788C" font-weight="700">&gt; </tspan>Python, Bash, C#, Linux, Docker, Proxmox<tspan class="blink" fill="#00788C"> ▌</tspan></text>
+  <rect x="1" y="1" width="878" height="158" rx="10" fill="none" stroke="#19D3EE" stroke-width="2"/>
+  <text class="s" x="40" y="76" font-size="46" font-weight="700" letter-spacing="-.8" fill="#0B2530">Owen W.</text>
+  <text class="s" x="42" y="106" font-size="17" font-weight="600" fill="#00788C">Computer programming student</text>
+  <text class="s" x="42" y="130" font-size="15" fill="#48636E">Clover Park Technical College, Washington</text>
   <path d="M678 42 L704 74 M704 74 L746 66 M704 74 L718 116 M718 116 L758 108 M758 108 L746 66" transform="translate(4 4)" stroke="#19D3EE" stroke-width="2" fill="none"/>
   <path d="M678 42 L704 74 M704 74 L746 66 M704 74 L718 116 M718 116 L758 108 M758 108 L746 66" stroke="#0B2530" stroke-width="1.4" fill="none"/>
   <circle cx="681" cy="45" r="8" fill="#19D3EE"/><circle cx="678" cy="42" r="8" fill="#FFFFFF" stroke="#0B2530" stroke-width="1.8"/>

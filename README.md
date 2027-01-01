@@ -1,23 +1,27 @@
-![Owen W., computer programming student](githubheader.svg)
+![Owen W., computer programming student at Clover Park Technical College, Washington](githubheader.svg)
 
-Washington-based, studying at Clover Park Technical College. I build things I
-want to exist, then spend longer keeping them running than I spent building them.
+I build things I want to exist, then spend longer keeping them running than I spent
+building them. I've been working with computers since I was 7 years old.
 
-<h3><img src="assets/about.svg" alt="A Little About Me" height="38"></h3>
+## Skills
 
-- I've been working with computers since I was 7 years old.
-- I love space!
-- I like anime, manga, and video games.
-- Spider-Man is my favorite superhero.
-- Yes, both of my rigs are named after Keyblades from Kingdom Hearts.
+| Area | Tools |
+| --- | --- |
+| Languages | Python, Bash, C# |
+| Systems | Linux, Windows, Proxmox, TrueNAS |
+| Services | Docker, Docker Compose, Tailscale |
 
-<h3><img src="assets/rigs.svg" alt="My Rigs" height="38"></h3>
+## Homelab
+
+I run my own server for services, storage and games:
+
+- Minecraft server in Docker
+- TrueNAS virtual machine for bulk storage
+- Remote access through Tailscale
 
 <img src="assets/oblivion.svg" width="400" alt="oblivion, Main rig. System: Windows 11 Home, CPU: i9-12900K, GPU: Nvidia GeForce RTX 3080, Memory: 32GB Corsair Dominator Platinum"> <img src="assets/oathkeeper.svg" width="400" alt="oathkeeper, Proxmox server, services and NAS. CPU: Ryzen 7 2700X, GPU: Nvidia GeForce GTX 1050 Ti, Memory: 32GB Corsair Vengeance, Storage: 500GB SSD for the OS, 3x 1TB HDD">
 
-<h3><img src="assets/homelab.svg" alt="Homelab" height="38"></h3>
+## Outside of programming
 
-- Game servers in Docker: Minecraft (vanilla)
-- TrueNAS virtual machine on the bulk drives: pools named after stars, starting with `vega`
-- Tailscale for remote access
-- Compose stacks live in `~/servers`
+Space, anime, manga, video games and Spider-Man. Both of my machines are named after
+Keyblades from Kingdom Hearts.
