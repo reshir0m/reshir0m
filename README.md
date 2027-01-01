@@ -7,7 +7,8 @@ building them. I've been working with computers since I was 7 years old.
 
 | Area | Tools |
 | --- | --- |
-| Languages | Python, Bash, C# |
+| Languages | Python, SQL, PowerShell, Bash |
+| Tools | Git, GitHub, pytest, SQL Server |
 | Systems | Linux, Windows, Proxmox, TrueNAS |
 | Services | Docker, Docker Compose, Tailscale |
 
